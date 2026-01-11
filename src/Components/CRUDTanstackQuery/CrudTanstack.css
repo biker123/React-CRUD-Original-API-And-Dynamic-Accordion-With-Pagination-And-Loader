@@ -1,0 +1,282 @@
+/* ===========================
+   CRUD TanStack - Scoped CSS
+   (no body/header/global mess)
+=========================== */
+
+.crud-original-tanstack-main-sec {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 16px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.crud-original-tanstack-main-sec h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  color: #111827;
+  margin-bottom: 25px;
+}
+
+/* ===========================
+   FORM
+=========================== */
+.crud-original-tanstack-main-sec form {
+  display: grid;
+  grid-template-columns: 1fr 160px 120px;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.crud-original-tanstack-main-sec input {
+  width: 100%;
+  height: 42px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+  font-size: 14px;
+  text-transform: capitalize;
+  transition: 0.2s ease;
+}
+
+.crud-original-tanstack-main-sec input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.18);
+}
+
+.crud-original-tanstack-main-sec form button {
+  height: 42px;
+  padding: 0 14px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 400;
+  font-size: 14px;
+  cursor: pointer;
+  background: #111827;
+  color: #ffffff;
+  transition: 0.2s ease;
+}
+
+.crud-original-tanstack-main-sec form button:hover {
+  transform: translateY(-1px);
+  opacity: 0.8;
+  background: rgb(0, 136, 0);
+}
+
+.crud-original-tanstack-main-sec form button:active {
+  transform: translateY(0px);
+}
+
+/* ===========================
+   LIST
+=========================== */
+.posts-list-crud-original {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* each item card */
+.posts-list-crud-original>div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #eef2f7;
+  border-radius: 12px;
+  background: #fafafa;
+}
+
+.posts-list-crud-original>div strong {
+  font-size: 14px;
+  color: #111827;
+  font-weight: 700;
+  min-width: 280px;
+}
+
+/* price text */
+.posts-list-crud-original>div {
+  color: #374151;
+  font-size: 14px;
+}
+
+/* buttons group */
+.posts-list-crud-original>div button {
+  padding: 8px 18px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+/* Edit button */
+.posts-list-crud-original>div button:nth-of-type(1) {
+  background: #2563eb;
+  color: white;
+}
+
+.posts-list-crud-original>div button:nth-of-type(1):hover {
+  opacity: 0.6;
+  background: #168600;
+}
+
+/* Delete button */
+.posts-list-crud-original>div button:nth-of-type(2) {
+  background: #ef4444;
+  color: white;
+}
+
+.posts-list-crud-original>div button:nth-of-type(2):hover {
+  opacity: 0.6;
+  background: #ff5622;
+}
+
+/* ===========================
+   PAGINATION
+=========================== */
+.pagination-bar-crud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 30px;
+  padding-top: 14px;
+  border-top: 1px dashed #e5e7eb;
+}
+
+.pagination-bar-crud span {
+  font-weight: 600;
+  color: #001033;
+}
+
+.pagination-bar-crud button {
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: 1px solid #230066;
+  background: #230066;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.pagination-bar-crud button:hover {
+  box-shadow: inset 0 50px #d37f00;
+  border: 1px solid #d37f00;
+}
+
+.pagination-bar-crud button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ===========================
+   LOADER
+=========================== */
+.loader-wrap {
+  width: 100%;
+  min-height: 220px;
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  text-align: center;
+  padding: 16px;
+}
+
+.loader-spinner {
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  border: 5px solid #e5e7eb;
+  border-top-color: #111827;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto;
+}
+
+.loading-cmn-text {
+  font-weight: 700;
+  color: #374151;
+  font-size: 14px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.price-div-list {
+  min-width: 70px;
+  text-align: center;
+  color: #001142;
+}
+
+.btn-div-cls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 700px) {
+  .crud-original-tanstack-main-sec {
+    padding: 14px;
+  }
+
+  .posts-list-crud-original>div strong {
+    min-width: 100%;
+  }
+
+  .price-div-list {
+    min-width: 100%;
+    text-align: left;
+  }
+
+  .btn-div-cls {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .crud-original-tanstack-main-sec form {
+    grid-template-columns: 1fr;
+  }
+
+  .crud-original-tanstack-main-sec form button {
+    width: 100%;
+  }
+
+  /* list item stacked */
+  .posts-list-crud-original>div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .posts-list-crud-original>div button {
+    width: 100%;
+  }
+
+  .pagination-bar-crud {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .pagination-bar-crud button {
+    width: 100%;
+  }
+
+  .pagination-bar-crud span {
+    text-align: center;
+  }
+}

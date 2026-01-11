@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "What is the useState hook in React?",
+    "answer": "The useState hook is used to manage state inside functional components. It takes an initial value and returns an array with two items: the current state value and a function to update the state."
+  },
+  {
+    "id": 2,
+    "question": "What is the difference between Props and State?",
+    "answer": "Props are passed from parent to child components and are read-only. State is internal data managed inside a component, and when it changes, the component re-renders."
+  },
+  {
+    "id": 3,
+    "question": "Why do we use useEffect in React?",
+    "answer": "useEffect is used to handle side effects such as API calls, event listeners, DOM updates, and syncing data with localStorage. The dependency array controls when the effect runs."
+  },
+  {
+    "id": 4,
+    "question": "What are the benefits of using TanStack Query?",
+    "answer": "TanStack Query provides automatic caching, background refetching, loading/error handling, pagination support, retry logic, and stale-time management. It reduces manual code compared to useEffect and useState."
+  },
+  {
+    "id": 5,
+    "question": "Why is the key prop important in React?",
+    "answer": "The key prop is important when rendering lists because React uses it to identify which items have changed, been added, or removed. Unique keys help improve performance and reduce UI bugs."
+  }
+]
